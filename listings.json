@@ -1,16 +1,5 @@
 [
   {
-    "listing": "/projectbase/index.html",
-    "items": [
-      "/projectbase/projects/rdn-2026-006.html",
-      "/projectbase/projects/rdn-2026-005.html",
-      "/projectbase/projects/rdn-2026-001.html",
-      "/projectbase/projects/rdn-2026-003.html",
-      "/projectbase/projects/rdn-2026-004.html",
-      "/projectbase/projects/rdn-2026-002.html"
-    ]
-  },
-  {
     "listing": "/posts.html",
     "items": [
       "/posts/2026-10-23-mailing-list.html",
@@ -78,6 +67,17 @@
       "/posts/2022-12-07-SC-meeting.html",
       "/posts/2022-11-01-SC-formed.html",
       "/posts/2022-10-28-network-formed.html"
+    ]
+  },
+  {
+    "listing": "/projectbase/index.html",
+    "items": [
+      "/projectbase/projects/rdn-2026-006.html",
+      "/projectbase/projects/rdn-2026-005.html",
+      "/projectbase/projects/rdn-2026-001.html",
+      "/projectbase/projects/rdn-2026-004.html",
+      "/projectbase/projects/rdn-2026-002.html",
+      "/projectbase/projects/rdn-2026-003.html"
     ]
   }
 ]
