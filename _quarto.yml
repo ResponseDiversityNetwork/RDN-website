@@ -4,6 +4,7 @@ project:
   # Copies the project register from the rdn-projectbase repo into projectbase/
   pre-render: scripts/sync_projectbase.py
   resources:
+    - CNAME   # custom domain for GitHub Pages; must be in every build
     - projectbase/data/projects.json
     - projectbase/data/tags.json
   preview:
@@ -12,7 +13,7 @@ project:
 
 website:
   title: ""
-  site-url: https://responsediversitynetwork.github.io/RDN-website/
+  site-url: https://www.responsediversitynetwork.org/
   repo-url: https://github.com/ResponseDiversityNetwork/RDN-website
   navbar:
     # logo: "assets/logo/Horizontal_Lockup_Black.png"
